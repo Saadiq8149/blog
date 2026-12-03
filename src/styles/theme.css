@@ -10,25 +10,25 @@
   --font-app: var(--font-google-sans-code);
 }
 
-/* Light theme values */
+/* Light theme */
 :root,
 [data-theme="light"] {
-  --background: #fdfdfd;
-  --foreground: #282728;
-  --accent: #006cac;
+  --background: #f7f7f7;
+  --foreground: #202020;
+  --accent: #b42332;
   --accent-foreground: #ffffff;
-  --muted: #e6e6e6;
-  --muted-foreground: #6b7280;
-  --border: #ece9e9;
+  --muted: #e9e9e9;
+  --muted-foreground: #737373;
+  --border: #dedede;
 }
 
-/* Dark theme values */
+/* Dark theme */
 [data-theme="dark"] {
-  --background: #212737;
-  --foreground: #eaedf3;
-  --accent: #ff6b01;
+  --background: #111111;
+  --foreground: #e8e8e8;
+  --accent: #e04452;
   --accent-foreground: #ffffff;
-  --muted: #343f60;
-  --muted-foreground: #afb9ca;
-  --border: #ab4b08;
+  --muted: #252525;
+  --muted-foreground: #999999;
+  --border: #303030;
 }

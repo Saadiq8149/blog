@@ -3,8 +3,15 @@
 // your own tags here: analytics, site verification, extra <meta> or
 // <link>, stylesheets. This file is yours: AstroPaper never changes it
 // after release.
+import "katex/dist/katex.min.css";
 type Props = {
   title: string;
   description: string;
 };
 ---
+
+<style is:global>
+  .app-prose .katex-display {
+    color: var(--foreground);
+  }
+</style>
