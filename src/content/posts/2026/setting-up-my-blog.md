@@ -8,10 +8,9 @@ draft: false
 tags:
   - Astro
   - AstroPaper
-  - Blog Info
+  - Blog
 description: Setting up my blog in Astro using the AstroPaper theme
 ---
 
 ## Motivation
 
-rec 1
